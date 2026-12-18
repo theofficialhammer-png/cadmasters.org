@@ -1,0 +1,412 @@
+==== 2026-12-18T22:29:13+00:00  https://www.cadmasters.org/
+w1| [1/300] depth 0  https://www.cadmasters.org/
+w1|     saved -> html/index.html   links:+28  buttons clicked:6 (new URLs via buttons: 0)
+w1|     hover[main]: 885/885 elements tried, 146 react (css 146, js 0), 0 listener-only  [14.7s]
+w1| [2/300] depth 1  https://www.cadmasters.org/about/index
+w1|     saved -> html/about/index/index.html   links:+0  buttons clicked:3 (new URLs via buttons: 0)
+w1|     hover[sub]: 198/198 elements tried, 29 react (css 29, js 0), 0 listener-only  [2.3s]
+w1| [3/300] depth 1  https://www.cadmasters.org/about/authorization
+w1|     saved -> html/about/authorization/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 390/390 elements tried, 67 react (css 67, js 0), 0 listener-only  [14.0s]
+w1| [4/300] depth 1  https://www.cadmasters.org/about/award
+w1|     saved -> html/about/award/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 362/362 elements tried, 54 react (css 54, js 0), 0 listener-only  [6.8s]
+w1| [5/300] depth 1  https://www.cadmasters.org/about/client
+w1|     saved -> html/about/client/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 505/505 elements tried, 81 react (css 81, js 0), 0 listener-only  [10.9s]
+w1| [6/300] depth 1  https://www.cadmasters.org/about/event
+w1|     HTTP 404
+w1| [6/300] depth 1  https://www.cadmasters.org/courses
+w1|     saved -> html/courses/index.html   links:+9  buttons clicked:1 (new URLs via buttons: 0)
+w1|     hover[sub]: 325/325 elements tried, 65 react (css 65, js 0), 0 listener-only  [6.3s]
+w1| [7/300] depth 1  https://www.cadmasters.org/architecture
+w1|     saved -> html/architecture/index.html   links:+9  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 290/290 elements tried, 59 react (css 59, js 0), 0 listener-only  [7.7s]
+w1| [8/300] depth 1  https://www.cadmasters.org/structure
+w1|     saved -> html/structure/index.html   links:+5  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 242/242 elements tried, 47 react (css 47, js 0), 0 listener-only  [6.0s]
+w1| [9/300] depth 1  https://www.cadmasters.org/mechanical
+w1|     saved -> html/mechanical/index.html   links:+3  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 220/220 elements tried, 41 react (css 41, js 0), 0 listener-only  [4.4s]
+w1| [10/300] depth 1  https://www.cadmasters.org/management
+w1|     saved -> html/management/index.html   links:+3  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 225/225 elements tried, 44 react (css 44, js 0), 0 listener-only  [4.4s]
+w1| [11/300] depth 1  https://www.cadmasters.org/bim
+w1|     saved -> html/bim/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 177/177 elements tried, 32 react (css 32, js 0), 0 listener-only  [3.2s]
+w1| [12/300] depth 1  https://www.cadmasters.org/graphics
+w1|     saved -> html/graphics/index.html   links:+2  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 165/165 elements tried, 29 react (css 29, js 0), 0 listener-only  [2.7s]
+w1| [13/300] depth 1  https://www.cadmasters.org/media
+w1|     saved -> html/media/index.html   links:+2  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 153/153 elements tried, 27 react (css 27, js 0), 0 listener-only  [3.3s]
+w1| [14/300] depth 1  https://www.cadmasters.org/careers
+w1|     saved -> html/careers/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 181/181 elements tried, 25 react (css 25, js 0), 0 listener-only  [2.9s]
+w1| [15/300] depth 1  https://www.cadmasters.org/contact
+w1|     saved -> html/contact/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 213/213 elements tried, 30 react (css 30, js 0), 0 listener-only  [2.6s]
+w1| [16/300] depth 1  https://www.cadmasters.org/about
+w1| [16/300] depth 1  https://www.cadmasters.org/authorization
+w1| [16/300] depth 1  https://www.cadmasters.org/client
+w1| [16/300] depth 1  https://www.cadmasters.org/courses/ai-in-action
+w1|     saved -> html/courses/ai-in-action/index.html   links:+3  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 268/268 elements tried, 35 react (css 35, js 0), 0 listener-only  [8.4s]
+w1| [17/300] depth 1  https://www.cadmasters.org/courses/introduction-to-construction-contracts-review-ccr
+w1|     saved -> html/courses/introduction-to-construction-contracts-review-ccr/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 252/252 elements tried, 35 react (css 35, js 0), 0 listener-only  [3.4s]
+w1| [18/300] depth 1  https://www.cadmasters.org/courses/matlab-for-engineering-applications
+w1|     saved -> html/courses/matlab-for-engineering-applications/index.html   links:+3  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 232/232 elements tried, 33 react (css 33, js 0), 0 listener-only  [4.5s]
+w1| [19/300] depth 1  https://www.cadmasters.org/courses/csi-diploma-sap2000-etabs-safe-csi-column
+w1|     saved -> html/courses/csi-diploma-sap2000-etabs-safe-csi-column/index.html   links:+3  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 282/282 elements tried, 38 react (css 38, js 0), 0 listener-only  [4.7s]
+w1| [20/300] depth 1  https://www.cadmasters.org/courses/archviz
+w1|     saved -> html/courses/archviz/index.html   links:+3  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 227/227 elements tried, 33 react (css 33, js 0), 0 listener-only  [4.3s]
+w1| [21/300] depth 1  https://www.cadmasters.org/courses/bim-construction-technical-office-structure
+w1|     saved -> html/courses/bim-construction-technical-office-structure/index.html   links:+2  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 277/277 elements tried, 36 react (css 36, js 0), 0 listener-only  [4.5s]
+w1| [22/300] depth 1  https://www.cadmasters.org/certificate
+w1|     saved -> html/about/certificate/index.html   links:+1  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 360/360 elements tried, 85 react (css 85, js 0), 0 listener-only  [10.3s]
+w1| [23/300] depth 1  https://www.cadmasters.org/terms-and-conditions
+w1|     saved -> html/terms-and-conditions/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 156/156 elements tried, 23 react (css 23, js 0), 0 listener-only  [2.1s]
+w1| [24/300] depth 1  https://www.cadmasters.org/privacy-policy
+w1|     saved -> html/privacy-policy/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 151/151 elements tried, 23 react (css 23, js 0), 0 listener-only  [3.3s]
+w1| [25/300] depth 1  https://www.cadmasters.org/refund-policy
+w1|     saved -> html/refund-policy/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 158/158 elements tried, 23 react (css 23, js 0), 0 listener-only  [2.2s]
+w1| [26/300] depth 2  https://www.cadmasters.org/dashboard
+w1| [26/300] depth 2  https://www.cadmasters.org/courses/bim-construction-technical-office-mep
+w1|     saved -> html/courses/bim-construction-technical-office-mep/index.html   links:+1  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 278/278 elements tried, 36 react (css 36, js 0), 0 listener-only  [4.3s]
+w1| [27/300] depth 2  https://www.cadmasters.org/courses/bim-construction-technical-office-architecture
+w1|     saved -> html/courses/bim-construction-technical-office-architecture/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 296/296 elements tried, 38 react (css 38, js 0), 0 listener-only  [3.9s]
+w1| [28/300] depth 2  https://www.cadmasters.org/courses/business-for-designers-&-engineers
+w1|     saved -> html/courses/business-for-designers-_-engineers/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 260/260 elements tried, 36 react (css 36, js 0), 0 listener-only  [5.7s]
+w1| [29/300] depth 2  https://www.cadmasters.org/courses/power-bi
+w1|     saved -> html/courses/power-bi/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 227/227 elements tried, 33 react (css 33, js 0), 0 listener-only  [4.7s]
+w1| [30/300] depth 2  https://www.cadmasters.org/courses/3d-architecture-visualization-track-using-sketchup-&-more...
+w1|     saved -> html/courses/3d-architecture-visualization-track-using-sketchup-_-more.../index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 278/278 elements tried, 38 react (css 38, js 0), 0 listener-only  [4.3s]
+w1| [31/300] depth 2  https://www.cadmasters.org/courses/revit-architecture-professional
+w1|     saved -> html/courses/revit-architecture-professional/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 379/379 elements tried, 51 react (css 51, js 0), 0 listener-only  [5.3s]
+w1| [32/300] depth 2  https://www.cadmasters.org/courses?page=2
+w1|     saved -> html/courses/index__q_46589c7a.html   links:+13  buttons clicked:1 (new URLs via buttons: 0)
+w1|     hover[sub]: 329/329 elements tried, 65 react (css 65, js 0), 0 listener-only  [6.3s]
+w1| [33/300] depth 2  https://www.cadmasters.org/courses?page=3
+w1|     saved -> html/courses/index__q_9ba92584.html   links:+11  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 313/313 elements tried, 62 react (css 62, js 0), 0 listener-only  [8.1s]
+w1| [34/300] depth 2  https://www.cadmasters.org/courses/3ds-max-&-v-ray-for-architecture
+w1|     saved -> html/courses/3ds-max-_-v-ray-for-architecture/index.html   links:+1  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 351/351 elements tried, 47 react (css 47, js 0), 0 listener-only  [5.9s]
+w1| [35/300] depth 2  https://www.cadmasters.org/courses/ai-architecture
+w1|     saved -> html/courses/ai-architecture/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 261/261 elements tried, 36 react (css 36, js 0), 0 listener-only  [4.9s]
+w1| [36/300] depth 2  https://www.cadmasters.org/courses/architecture-finishing
+w1|     saved -> html/courses/architecture-finishing/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 295/295 elements tried, 40 react (css 40, js 0), 0 listener-only  [3.1s]
+w1| [37/300] depth 2  https://www.cadmasters.org/courses/photoshop-in-architectural-visualization
+w1|     saved -> html/courses/photoshop-in-architectural-visualization/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 283/283 elements tried, 39 react (css 39, js 0), 0 listener-only  [3.3s]
+w1| [38/300] depth 2  https://www.cadmasters.org/courses/revit-architecture-expert
+w1|     saved -> html/courses/revit-architecture-expert/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 234/234 elements tried, 34 react (css 34, js 0), 0 listener-only  [3.8s]
+w1| [39/300] depth 2  https://www.cadmasters.org/courses/rhinoceros-&-grasshoppers
+w1|     saved -> html/courses/rhinoceros-_-grasshoppers/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 315/315 elements tried, 42 react (css 42, js 0), 0 listener-only  [4.8s]
+w1| [40/300] depth 2  https://www.cadmasters.org/courses/autocad-2d
+w1|     saved -> html/courses/autocad-2d/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 237/237 elements tried, 35 react (css 35, js 0), 0 listener-only  [5.3s]
+w1| [41/300] depth 2  https://www.cadmasters.org/courses/corona
+w1|     saved -> html/courses/corona/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 227/227 elements tried, 33 react (css 33, js 0), 0 listener-only  [3.3s]
+w1| [42/300] depth 2  https://www.cadmasters.org/courses/technical-drawing-using-autocad
+w1|     saved -> html/courses/technical-drawing-using-autocad/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 440/440 elements tried, 57 react (css 57, js 0), 0 listener-only  [5.1s]
+w1| [43/300] depth 2  https://www.cadmasters.org/courses/autocad-civil-3d
+w1|     saved -> html/courses/autocad-civil-3d/index.html   links:+1  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 276/276 elements tried, 38 react (css 38, js 0), 0 listener-only  [4.6s]
+w1| [44/300] depth 2  https://www.cadmasters.org/courses/infrastructure-diploma
+w1|     saved -> html/courses/infrastructure-diploma/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 279/279 elements tried, 38 react (css 38, js 0), 0 listener-only  [3.8s]
+w1| [45/300] depth 2  https://www.cadmasters.org/courses/technical-office
+w1|     saved -> html/courses/technical-office/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 279/279 elements tried, 38 react (css 38, js 0), 0 listener-only  [5.3s]
+w1| [46/300] depth 2  https://www.cadmasters.org/courses/tekla-structures-steel
+w1|     saved -> html/courses/tekla-structures-steel/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 288/288 elements tried, 39 react (css 39, js 0), 0 listener-only  [6.7s]
+w1| [47/300] depth 2  https://www.cadmasters.org/courses/revit-structure-professional
+w1|     saved -> html/courses/revit-structure-professional/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 316/316 elements tried, 43 react (css 43, js 0), 0 listener-only  [6.3s]
+w1| [48/300] depth 2  https://www.cadmasters.org/courses/solidworks
+w1|     saved -> html/courses/solidworks/index.html   links:+1  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 312/312 elements tried, 41 react (css 41, js 0), 0 listener-only  [3.7s]
+w1| [49/300] depth 2  https://www.cadmasters.org/courses/fusion-360
+w1|     saved -> html/courses/fusion-360/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 228/228 elements tried, 33 react (css 33, js 0), 0 listener-only  [3.2s]
+w1| [50/300] depth 2  https://www.cadmasters.org/courses/revit-mep
+w1|     saved -> html/courses/revit-mep/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 351/351 elements tried, 47 react (css 47, js 0), 0 listener-only  [5.9s]
+w1| [51/300] depth 2  https://www.cadmasters.org/courses/pmp
+w1|     saved -> html/courses/pmp/index.html   links:+1  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 367/367 elements tried, 49 react (css 49, js 0), 0 listener-only  [4.3s]
+w1| [52/300] depth 2  https://www.cadmasters.org/courses/primavera
+w1|     saved -> html/courses/primavera/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 361/361 elements tried, 48 react (css 48, js 0), 0 listener-only  [5.3s]
+w1| [53/300] depth 2  https://www.cadmasters.org/courses/navisworks
+w1|     saved -> html/courses/navisworks/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 229/229 elements tried, 33 react (css 33, js 0), 0 listener-only  [2.4s]
+w1| [54/300] depth 2  https://www.cadmasters.org/courses/graphic-designer-track
+w1|     saved -> html/courses/graphic-designer-track/index.html   links:+1  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 336/336 elements tried, 42 react (css 42, js 0), 0 listener-only  [4.0s]
+w1| [55/300] depth 2  https://www.cadmasters.org/courses/motion-graphic-track
+w1|     saved -> html/courses/motion-graphic-track/index.html   links:+1  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 255/255 elements tried, 32 react (css 32, js 0), 0 listener-only  [3.8s]
+w1| [56/300] depth 2  https://www.cadmasters.org/media/albums/asdasd
+w1|     saved -> html/media/albums/asdasd/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 132/132 elements tried, 23 react (css 23, js 0), 0 listener-only  [3.3s]
+w1| [57/300] depth 2  https://www.cadmasters.org/media/albums/rvit-course
+w1|     saved -> html/media/albums/rvit-course/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 168/168 elements tried, 32 react (css 32, js 0), 0 listener-only  [3.9s]
+w1| [58/300] depth 2  https://www.cadmasters.org/courses/33
+w1|     saved -> html/courses/33/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 367/367 elements tried, 49 react (css 49, js 0), 0 listener-only  [4.1s]
+w1| [59/300] depth 2  https://www.cadmasters.org/courses/34
+w1|     saved -> html/courses/34/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 361/361 elements tried, 48 react (css 48, js 0), 0 listener-only  [5.0s]
+w1| [60/300] depth 2  https://www.cadmasters.org/courses/35
+w1|     saved -> html/courses/35/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 229/229 elements tried, 33 react (css 33, js 0), 0 listener-only  [2.2s]
+w1| [61/300] depth 2  https://www.cadmasters.org/courses/36
+w1|     saved -> html/courses/36/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 312/312 elements tried, 41 react (css 41, js 0), 0 listener-only  [5.1s]
+w1| [62/300] depth 2  https://www.cadmasters.org/courses/37
+w1|     saved -> html/courses/37/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 228/228 elements tried, 33 react (css 33, js 0), 0 listener-only  [2.6s]
+w1| [63/300] depth 2  https://www.cadmasters.org/courses/38
+w1|     saved -> html/courses/38/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 351/351 elements tried, 47 react (css 47, js 0), 0 listener-only  [4.0s]
+w1| [64/300] depth 2  https://www.cadmasters.org/courses/39
+w1|     saved -> html/courses/39/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 276/276 elements tried, 38 react (css 38, js 0), 0 listener-only  [4.4s]
+w1| [65/300] depth 2  https://www.cadmasters.org/courses/40
+w1|     saved -> html/courses/40/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 279/279 elements tried, 38 react (css 38, js 0), 0 listener-only  [3.9s]
+w1| [66/300] depth 2  https://www.cadmasters.org/courses/41
+w1|     saved -> html/courses/41/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 279/279 elements tried, 38 react (css 38, js 0), 0 listener-only  [3.1s]
+w1| [67/300] depth 2  https://www.cadmasters.org/courses/44
+w1|     saved -> html/courses/44/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 351/351 elements tried, 47 react (css 47, js 0), 0 listener-only  [3.7s]
+w1| [68/300] depth 2  https://www.cadmasters.org/courses/46
+w1|     saved -> html/courses/46/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 261/261 elements tried, 36 react (css 36, js 0), 0 listener-only  [4.1s]
+w1| [69/300] depth 2  https://www.cadmasters.org/courses/47
+w1|     saved -> html/courses/47/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 295/295 elements tried, 40 react (css 40, js 0), 0 listener-only  [4.5s]
+w1| [70/300] depth 2  https://www.cadmasters.org/courses/61
+w1|     saved -> html/courses/61/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 296/296 elements tried, 38 react (css 38, js 0), 0 listener-only  [3.6s]
+w1| [71/300] depth 2  https://www.cadmasters.org/courses/62
+w1|     saved -> html/courses/62/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 278/278 elements tried, 36 react (css 36, js 0), 0 listener-only  [4.9s]
+w1| [72/300] depth 2  https://www.cadmasters.org/about/shop-details.html
+w1|     HTTP 404
+w1| [72/300] depth 3  https://www.cadmasters.org/courses/63
+w1|     saved -> html/courses/63/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 277/277 elements tried, 36 react (css 36, js 0), 0 listener-only  [3.1s]
+w1| [73/300] depth 3  https://www.cadmasters.org/courses/technical-drawing-using-autocad?page=2
+w1|     saved -> html/courses/technical-drawing-using-autocad/index__q_46589c7a.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 440/440 elements tried, 57 react (css 57, js 0), 0 listener-only  [4.8s]
+w1| [74/300] depth 3  https://www.cadmasters.org/courses/corona?page=2
+w1|     saved -> html/courses/corona/index__q_46589c7a.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 227/227 elements tried, 33 react (css 33, js 0), 0 listener-only  [2.5s]
+w1| [75/300] depth 3  https://www.cadmasters.org/courses/autocad-2d?page=2
+w1|     saved -> html/courses/autocad-2d/index__q_46589c7a.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 237/237 elements tried, 35 react (css 35, js 0), 0 listener-only  [4.1s]
+w1| [76/300] depth 3  https://www.cadmasters.org/courses/rhinoceros-&-grasshoppers?page=2
+w1|     saved -> html/courses/rhinoceros-_-grasshoppers/index__q_46589c7a.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 315/315 elements tried, 42 react (css 42, js 0), 0 listener-only  [2.7s]
+w1| [77/300] depth 3  https://www.cadmasters.org/courses/revit-architecture-expert?page=2
+w1|     saved -> html/courses/revit-architecture-expert/index__q_46589c7a.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 234/234 elements tried, 34 react (css 34, js 0), 0 listener-only  [4.1s]
+w1| [78/300] depth 3  https://www.cadmasters.org/courses/photoshop-in-architectural-visualization?page=2
+w1|     saved -> html/courses/photoshop-in-architectural-visualization/index__q_46589c7a.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 283/283 elements tried, 39 react (css 39, js 0), 0 listener-only  [3.8s]
+w1| [79/300] depth 3  https://www.cadmasters.org/courses/architecture-finishing?page=2
+w1|     saved -> html/courses/architecture-finishing/index__q_46589c7a.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 295/295 elements tried, 40 react (css 40, js 0), 0 listener-only  [4.4s]
+w1| [80/300] depth 3  https://www.cadmasters.org/courses/ai-architecture?page=2
+w1|     saved -> html/courses/ai-architecture/index__q_46589c7a.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 261/261 elements tried, 36 react (css 36, js 0), 0 listener-only  [4.4s]
+w1| [81/300] depth 3  https://www.cadmasters.org/courses/advanced-v-rray-&-rendering-application?page=2
+w1|     HTTP 404
+w1| [81/300] depth 3  https://www.cadmasters.org/courses/3ds-max-&-v-ray-for-architecture?page=2
+w1|     saved -> html/courses/3ds-max-_-v-ray-for-architecture/index__q_46589c7a.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 351/351 elements tried, 47 react (css 47, js 0), 0 listener-only  [4.2s]
+w1| [82/300] depth 3  https://www.cadmasters.org/courses/revit-structure-professional?page=2
+w1|     saved -> html/courses/revit-structure-professional/index__q_46589c7a.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 316/316 elements tried, 43 react (css 43, js 0), 0 listener-only  [5.6s]
+w1| [83/300] depth 3  https://www.cadmasters.org/courses/tekla-structures-steel?page=2
+w1|     saved -> html/courses/tekla-structures-steel/index__q_46589c7a.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 288/288 elements tried, 39 react (css 39, js 0), 0 listener-only  [4.2s]
+w1| [84/300] depth 3  https://www.cadmasters.org/courses?page=1
+w1|     saved -> html/courses/index__q_2679a79d.html   links:+12  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 325/325 elements tried, 65 react (css 65, js 0), 0 listener-only  [7.4s]
+w1| [85/300] depth 3  https://www.cadmasters.org/courses/technical-office?page=3
+w1|     saved -> html/courses/technical-office/index__q_9ba92584.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 279/279 elements tried, 38 react (css 38, js 0), 0 listener-only  [2.7s]
+w1| [86/300] depth 3  https://www.cadmasters.org/courses/infrastructure-diploma?page=3
+w1|     saved -> html/courses/infrastructure-diploma/index__q_9ba92584.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 279/279 elements tried, 38 react (css 38, js 0), 0 listener-only  [4.5s]
+w1| [87/300] depth 3  https://www.cadmasters.org/courses/autocad-civil-3d?page=3
+w1|     saved -> html/courses/autocad-civil-3d/index__q_9ba92584.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 276/276 elements tried, 38 react (css 38, js 0), 0 listener-only  [5.0s]
+w1| [88/300] depth 3  https://www.cadmasters.org/courses/revit-mep?page=3
+w1|     saved -> html/courses/revit-mep/index__q_9ba92584.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 351/351 elements tried, 47 react (css 47, js 0), 0 listener-only  [5.3s]
+w1| [89/300] depth 3  https://www.cadmasters.org/courses/fusion-360?page=3
+w1|     saved -> html/courses/fusion-360/index__q_9ba92584.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 228/228 elements tried, 33 react (css 33, js 0), 0 listener-only  [3.0s]
+w1| [90/300] depth 3  https://www.cadmasters.org/courses/solidworks?page=3
+w1|     saved -> html/courses/solidworks/index__q_9ba92584.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 312/312 elements tried, 41 react (css 41, js 0), 0 listener-only  [4.4s]
+w1| [91/300] depth 3  https://www.cadmasters.org/courses/navisworks?page=3
+w1|     saved -> html/courses/navisworks/index__q_9ba92584.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 229/229 elements tried, 33 react (css 33, js 0), 0 listener-only  [3.3s]
+w1| [92/300] depth 3  https://www.cadmasters.org/courses/primavera?page=3
+w1|     saved -> html/courses/primavera/index__q_9ba92584.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 361/361 elements tried, 48 react (css 48, js 0), 0 listener-only  [5.2s]
+w1| [93/300] depth 3  https://www.cadmasters.org/courses/pmp?page=3
+w1|     saved -> html/courses/pmp/index__q_9ba92584.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 367/367 elements tried, 49 react (css 49, js 0), 0 listener-only  [4.1s]
+w1| [94/300] depth 3  https://www.cadmasters.org/courses/motion-graphic-track?page=3
+w1|     saved -> html/courses/motion-graphic-track/index__q_9ba92584.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 255/255 elements tried, 32 react (css 32, js 0), 0 listener-only  [3.6s]
+w1| [95/300] depth 3  https://www.cadmasters.org/courses/graphic-designer-track?page=3
+w1|     saved -> html/courses/graphic-designer-track/index__q_9ba92584.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 336/336 elements tried, 42 react (css 42, js 0), 0 listener-only  [3.9s]
+w1| [96/300] depth 3  https://www.cadmasters.org/courses/48
+w1|     saved -> html/courses/48/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 283/283 elements tried, 39 react (css 39, js 0), 0 listener-only  [4.2s]
+w1| [97/300] depth 3  https://www.cadmasters.org/courses/42
+w1|     saved -> html/courses/42/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 288/288 elements tried, 39 react (css 39, js 0), 0 listener-only  [3.5s]
+w1| [98/300] depth 3  https://www.cadmasters.org/courses/54
+w1|     saved -> html/courses/54/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 237/237 elements tried, 35 react (css 35, js 0), 0 listener-only  [5.6s]
+w1| [99/300] depth 3  https://www.cadmasters.org/courses/59
+w1|     saved -> html/courses/59/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 227/227 elements tried, 33 react (css 33, js 0), 0 listener-only  [1.7s]
+w1| [100/300] depth 3  https://www.cadmasters.org/courses/30
+w1|     saved -> html/courses/30/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 255/255 elements tried, 32 react (css 32, js 0), 0 listener-only  [2.6s]
+w1| [101/300] depth 3  https://www.cadmasters.org/courses/29
+w1|     saved -> html/courses/29/index.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 336/336 elements tried, 42 react (css 42, js 0), 0 listener-only  [5.3s]
+w1| [102/300] depth 4  https://www.cadmasters.org/courses/ai-in-action?page=1
+w1|     saved -> html/courses/ai-in-action/index__q_2679a79d.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 268/268 elements tried, 35 react (css 35, js 0), 0 listener-only  [4.5s]
+w1| [103/300] depth 4  https://www.cadmasters.org/courses/introduction-to-construction-contracts-review-ccr?page=1
+w1|     saved -> html/courses/introduction-to-construction-contracts-review-ccr/index__q_2679a79d.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 252/252 elements tried, 35 react (css 35, js 0), 0 listener-only  [2.4s]
+w1| [104/300] depth 4  https://www.cadmasters.org/courses/matlab-for-engineering-applications?page=1
+w1|     saved -> html/courses/matlab-for-engineering-applications/index__q_2679a79d.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 232/232 elements tried, 33 react (css 33, js 0), 0 listener-only  [11.8s]
+w1| [105/300] depth 4  https://www.cadmasters.org/courses/csi-diploma-sap2000-etabs-safe-csi-column?page=1
+w1|     saved -> html/courses/csi-diploma-sap2000-etabs-safe-csi-column/index__q_2679a79d.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 282/282 elements tried, 38 react (css 38, js 0), 0 listener-only  [4.3s]
+w1| [106/300] depth 4  https://www.cadmasters.org/courses/archviz?page=1
+w1|     saved -> html/courses/archviz/index__q_2679a79d.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 227/227 elements tried, 33 react (css 33, js 0), 0 listener-only  [3.2s]
+w1| [107/300] depth 4  https://www.cadmasters.org/courses/bim-construction-technical-office-structure?page=1
+w1|     saved -> html/courses/bim-construction-technical-office-structure/index__q_2679a79d.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 277/277 elements tried, 36 react (css 36, js 0), 0 listener-only  [3.5s]
+w1| [108/300] depth 4  https://www.cadmasters.org/courses/bim-construction-technical-office-mep?page=1
+w1|     saved -> html/courses/bim-construction-technical-office-mep/index__q_2679a79d.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 278/278 elements tried, 36 react (css 36, js 0), 0 listener-only  [5.4s]
+w1| [109/300] depth 4  https://www.cadmasters.org/courses/bim-construction-technical-office-architecture?page=1
+w1|     saved -> html/courses/bim-construction-technical-office-architecture/index__q_2679a79d.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 296/296 elements tried, 38 react (css 38, js 0), 0 listener-only  [3.0s]
+w1| [110/300] depth 4  https://www.cadmasters.org/courses/business-for-designers-&-engineers?page=1
+w1|     saved -> html/courses/business-for-designers-_-engineers/index__q_2679a79d.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 260/260 elements tried, 36 react (css 36, js 0), 0 listener-only  [5.2s]
+w1| [111/300] depth 4  https://www.cadmasters.org/courses/power-bi?page=1
+w1|     saved -> html/courses/power-bi/index__q_2679a79d.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 227/227 elements tried, 33 react (css 33, js 0), 0 listener-only  [3.3s]
+w1| [112/300] depth 4  https://www.cadmasters.org/courses/3d-architecture-visualization-track-using-sketchup-&-more...?page=1
+w1|     saved -> html/courses/3d-architecture-visualization-track-using-sketchup-_-more.../index__q_2679a79d.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 278/278 elements tried, 38 react (css 38, js 0), 0 listener-only  [3.7s]
+w1| [113/300] depth 4  https://www.cadmasters.org/courses/revit-architecture-professional?page=1
+w1|     saved -> html/courses/revit-architecture-professional/index__q_2679a79d.html   links:+0  buttons clicked:0 (new URLs via buttons: 0)
+w1|     hover[sub]: 379/379 elements tried, 51 react (css 51, js 0), 0 listener-only  [5.0s]
+
+Building the offline copy (links, stylesheets, fonts) ...
+  stylesheets: 12 files, 12 at a time
+  fonts: 26 files, 16 at a time
+    2/26
+    4/26
+    6/26
+    8/26
+    10/26
+    12/26
+    14/26
+    16/26
+    18/26
+    20/26
+    22/26
+    24/26
+    26/26
+  downloading photos/videos: 293 files, 16 at a time
+  could not check the size of https://www.cadmasters.org/about/assets/img/shop/shop-shape.svg (Not Found)
+  could not check the size of https://www.cadmasters.org/assets/css/images/ui-icons_444444_256x240.png (Not Found)
+  could not check the size of https://www.cadmasters.org/assets/css/images/ui-icons_cc0000_256x240.png (Not Found)
+  could not check the size of https://www.cadmasters.org/assets/css/images/ui-icons_777620_256x240.png (Not Found)
+  could not check the size of https://www.cadmasters.org/assets/css/images/ui-icons_777777_256x240.png (Not Found)
+  could not check the size of https://www.cadmasters.org/assets/css/images/ui-icons_555555_256x240.png (Not Found)
+  could not check the size of https://www.cadmasters.org/assets/css/images/ui-icons_ffffff_256x240.png (Not Found)
+  could not check the size of https://www.cadmasters.org/assets/img/breadcrumb/campus-breadcrumb1.jpg (Not Found)
+    29/293
+  could not check the size of https://www.cadmasters.org/media/albums/assets/img/instagram/instagram-shape.svg (Not Found)
+  could not check the size of https://www.cadmasters.org/courses/assets/img/breadcrumb/breadcrumb-bg-2.jpg (Not Found)
+    58/293
+    87/293
+    116/293
+    145/293
+    174/293
+    203/293
+    232/293
+    261/293
+    290/293
+    293/293
+  downloading runtime-fetched photos/videos: 275 files, 16 at a time
+    27/275
+    54/275
+    81/275
+    108/275
+    135/275
+    162/275
+    189/275
+    216/275
+    243/275
+    270/275
+    275/275
+  downloading runtime-fetched fonts: 6 files, 6 at a time
+  runtime-fetched media: 281 files the pages fetched at runtime (downloading them now); 367 response(s) from other domains only listed in the manifest
+  122 pages, 12 stylesheets, 24 fonts
+  photos/videos: 283 downloaded (60.8 MB), 0 over the 90 MB limit, 10 failed (these got a same-size placeholder)
+  size of every photo/video: /tmp/crawl_work/cadmasters.org/media_sizes.csv
+
+Done. 113 pages + 9 state snapshots saved, 125 skipped, 3 errors
+Output: /tmp/crawl_work/cadmasters.org
+Time: crawl 18m 27s (1 browser start) + offline copy 2m 02s
+Offline copy: /tmp/crawl_work/cadmasters.org/local
+View it:      python site_crawler.py --view "/tmp/crawl_work/cadmasters.org"
