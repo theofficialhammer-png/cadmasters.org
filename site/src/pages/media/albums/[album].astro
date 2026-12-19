@@ -1,0 +1,67 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHero from '../../../components/PageHero.astro';
+import { PAGES, pageMeta } from '../../../lib/data';
+
+export function getStaticPaths() {
+  const albums = ['/media/albums/asdasd', '/media/albums/rvit-course'];
+  return albums.map((path) => ({ params: { album: path.split('/').pop() }, props: { path } }));
+}
+
+const { path } = Astro.props;
+const meta = pageMeta(path);
+const page = PAGES[path];
+const heading = page?.breadcrumb || meta.title?.split('|')[0]?.trim() || 'Gallery';
+---
+
+<BaseLayout title={meta.title || `${heading} | CAD Masters`} description={meta.desc} path={path}>
+  <PageHero
+    title={heading}
+    crumbs={[{ label: 'Home', href: '/' }, { label: 'Media', href: '/media' }, { label: heading }]}
+  />
+  <section class="section">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6">
+      <div class="gallery-grid prose-cad" set:html={page?.body} />
+    </div>
+  </section>
+</BaseLayout>
+
+<dialog
+  id="lightbox"
+  class="max-w-5xl rounded-xl border-none bg-transparent p-2 backdrop:bg-navy/90"
+  aria-label="Image viewer"
+>
+  <img src="" alt="Selected image" class="max-h-[85vh] w-auto rounded-lg" />
+  <button
+    class="absolute right-3 top-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-navy shadow-lg"
+    aria-label="Close image viewer"
+  >
+    ✕
+  </button>
+</dialog>
+
+<style>
+  .gallery-grid img {
+    cursor: zoom-in;
+  }
+  dialog {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+  }
+</style>
+
+<script>
+  const dialog = document.getElementById('lightbox') as HTMLDialogElement | null;
+  const dialogImg = dialog?.querySelector('img');
+  dialog?.querySelector('button')?.addEventListener('click', () => dialog.close());
+  dialog?.addEventListener('click', (e) => {
+    if (e.target === dialog) dialog.close();
+  });
+  document.querySelectorAll<HTMLImageElement>('.gallery-grid img').forEach((img) => {
+    img.addEventListener('click', () => {
+      if (dialogImg) dialogImg.src = img.currentSrc || img.src;
+      dialog?.showModal();
+    });
+  });
+</script>

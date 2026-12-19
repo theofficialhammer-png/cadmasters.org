@@ -1,0 +1,92 @@
+[
+ {
+  "slug": "architecture",
+  "title": "Architecture",
+  "breadcrumb": "Architecture",
+  "courses": [
+   "3ds-max-&-v-ray-for-architecture",
+   "ai-architecture",
+   "architecture-finishing",
+   "photoshop-in-architectural-visualization",
+   "revit-architecture-expert",
+   "rhinoceros-&-grasshoppers",
+   "autocad-2d",
+   "corona",
+   "technical-drawing-using-autocad",
+   "revit-architecture-professional",
+   "3d-architecture-visualization-track-using-sketchup-&-more...",
+   "archviz"
+  ]
+ },
+ {
+  "slug": "bim",
+  "title": "BIM Tracks",
+  "breadcrumb": "BIM Tracks",
+  "courses": [
+   "bim-construction-technical-office-architecture",
+   "bim-construction-technical-office-mep",
+   "bim-construction-technical-office-structure"
+  ]
+ },
+ {
+  "slug": "graphics",
+  "title": "Graphics",
+  "breadcrumb": "Graphics",
+  "courses": [
+   "graphic-designer-track",
+   "motion-graphic-track"
+  ]
+ },
+ {
+  "slug": "management",
+  "title": "Management & Site",
+  "breadcrumb": "Management & Site",
+  "courses": [
+   "pmp",
+   "primavera",
+   "navisworks",
+   "power-bi",
+   "business-for-designers-&-engineers",
+   "introduction-to-construction-contracts-review-ccr",
+   "ai-in-action"
+  ]
+ },
+ {
+  "slug": "mechanical",
+  "title": "Mechanical & MEP",
+  "breadcrumb": "Mechanical & MEP",
+  "courses": [
+   "solidworks",
+   "fusion-360",
+   "revit-mep",
+   "autocad-2d",
+   "technical-drawing-using-autocad",
+   "matlab-for-engineering-applications"
+  ]
+ },
+ {
+  "slug": "structure",
+  "title": "Structure & Civil",
+  "breadcrumb": "Structure & Civil",
+  "courses": [
+   "autocad-civil-3d",
+   "infrastructure-diploma",
+   "technical-office",
+   "tekla-structures-steel",
+   "revit-structure-professional",
+   "autocad-2d",
+   "technical-drawing-using-autocad",
+   "csi-diploma-sap2000-etabs-safe-csi-column"
+  ]
+ },
+ {
+  "slug": "electrical",
+  "title": "Electrical",
+  "breadcrumb": "Electrical",
+  "courses": [
+   "revit-mep",
+   "technical-drawing-using-autocad",
+   "matlab-for-engineering-applications"
+  ]
+ }
+]

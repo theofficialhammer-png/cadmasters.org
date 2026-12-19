@@ -1,0 +1,87 @@
+---
+import { S } from '../lib/data';
+
+const slides = S.hero ?? [];
+const heading = S.name + ' — Learn to Earn';
+const sub = 'Engineering & BIM Training in Egypt';
+---
+
+<section class="relative" aria-label="Featured courses slider">
+  <div id="hero" class="relative h-[62vh] min-h-96 overflow-hidden bg-navy">
+    {
+      slides.map((s: any, i: number) => (
+        <div
+          class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000"
+          class:list={[i === 0 ? 'opacity-100' : 'opacity-0']}
+          style={`background-image: url('${s.url}')`}
+          data-slide={i}
+          aria-hidden={i === 0 ? 'false' : 'true'}
+        />
+      ))
+    }
+    <div class="absolute inset-0 bg-gradient-to-t from-navy/80 via-navy/25 to-transparent" aria-hidden="true"></div>
+
+    <div class="absolute inset-x-0 bottom-0">
+      <div class="mx-auto max-w-7xl px-4 pb-10 sm:px-6">
+        <h1 class="sr-only">{heading} — {sub}</h1>
+        <p class="max-w-xl text-lg font-semibold text-white drop-shadow sm:text-2xl">
+          {sub}
+        </p>
+        <p class="mt-1 text-sm font-medium text-white/85 drop-shadow">{heading}</p>
+        <div class="mt-5 flex flex-wrap gap-3">
+          <a href="/courses" class="btn-brand">Explore Courses</a>
+          <a href="/contact" class="btn-white">Contact Us</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="absolute inset-x-0 bottom-3 flex justify-center gap-2">
+      {
+        slides.map((_: any, i: number) => (
+          <button class="hero-dot h-2 w-2 rounded-full bg-white/50 transition-all" data-go={i} aria-label={`Go to slide ${i + 1}`} />
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<script>
+  const slides = Array.from(document.querySelectorAll<HTMLElement>('.hero-slide'));
+  const dots = Array.from(document.querySelectorAll<HTMLElement>('.hero-dot'));
+  if (slides.length > 1) {
+    let idx = 0;
+    let timer: ReturnType<typeof setInterval> | null = null;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const show = (n: number) => {
+      idx = (n + slides.length) % slides.length;
+      slides.forEach((s, i) => {
+        s.classList.toggle('opacity-100', i === idx);
+        s.classList.toggle('opacity-0', i !== idx);
+        s.setAttribute('aria-hidden', i === idx ? 'false' : 'true');
+      });
+      dots.forEach((d, i) => d.classList.toggle('w-6', i === idx));
+      dots.forEach((d, i) => d.classList.toggle('bg-white', i === idx));
+      dots.forEach((d, i) => d.classList.toggle('bg-white/50', i !== idx));
+    };
+    const start = () => {
+      if (!reduced && !timer) timer = setInterval(() => show(idx + 1), 6000);
+    };
+    const stop = () => {
+      if (timer) { clearInterval(timer); timer = null; }
+    };
+    dots.forEach((d) =>
+      d.addEventListener('click', () => {
+        show(Number((d as HTMLElement).dataset.go));
+        stop(); start();
+      })
+    );
+    const hero = document.getElementById('hero');
+    hero?.addEventListener('mouseenter', stop);
+    hero?.addEventListener('mouseleave', start);
+    hero?.addEventListener('focusin', stop);
+    hero?.addEventListener('focusout', start);
+    show(0);
+    start();
+  }
+</script>

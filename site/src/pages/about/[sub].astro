@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import Icon from '../../components/Icon.astro';
+import { PAGES, pageMeta } from '../../lib/data';
+
+export function getStaticPaths() {
+  const SUBS = [
+    { slug: 'authorization', heading: 'Accreditation, Authorizations and Cooperation' },
+    { slug: 'award', heading: 'Certificate Awards & Thanking' },
+    { slug: 'certificate', heading: 'Certificates' },
+    { slug: 'client', heading: 'Our Clients' },
+    { slug: 'event', heading: 'Mega Events' },
+  ];
+  return SUBS.map((sub) => ({ params: { sub: sub.slug }, props: { sub } }));
+}
+
+const { sub } = Astro.props;
+const path = `/about/${sub.slug}`;
+const meta = pageMeta(path);
+const page = PAGES[path];
+const title = meta.title || `${sub.heading} | CAD Masters`;
+const isEventShell = sub.slug === 'event';
+---
+
+<BaseLayout title={title} description={meta.desc} path={path}>
+  <PageHero
+    title={sub.heading}
+    crumbs={[{ label: 'Home', href: '/' }, { label: 'About Us', href: '/about/index' }, { label: sub.heading }]}
+  />
+  {
+    isEventShell ? (
+      <section class="section">
+        <div class="mx-auto max-w-3xl px-4 text-center sm:px-6">
+          <div class="flex flex-col items-center gap-4 rounded-2xl border border-dashed border-slate-300 bg-cream px-6 py-14">
+            <Icon name="clock" class="h-8 w-8 text-accent" />
+            <h2 class="text-xl font-bold text-navy">Mega events are coming soon</h2>
+            <p class="max-w-md text-sm leading-relaxed text-slate-600">
+              Our events gallery is being prepared. In the meantime, follow CAD Masters on social media or contact us to
+              learn about upcoming events.
+            </p>
+            <a href="/contact" class="btn-brand mt-2">
+              Contact Us <Icon name="arrow-right" class="h-4 w-4" />
+            </a>
+          </div>
+        </div>
+      </section>
+    ) : (
+      <section class="section">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6">
+          <div class="prose-cad" set:html={page?.body} />
+        </div>
+      </section>
+    )
+  }
+</BaseLayout>

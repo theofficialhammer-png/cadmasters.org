@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import ContactForm from '../components/ContactForm.astro';
+import Branches from '../components/Branches.astro';
+import { pageMeta } from '../lib/data';
+
+const meta = pageMeta('/contact');
+const title = meta.title || 'Contact Us | CAD Masters';
+---
+
+<BaseLayout title={title} description={meta.desc} path="/contact">
+  <PageHero title="Contact Us" crumbs={[{ label: 'Home', href: '/' }, { label: 'Contact Us' }]} />
+  <ContactForm />
+  <div class="border-t border-slate-200"></div>
+  <Branches />
+</BaseLayout>

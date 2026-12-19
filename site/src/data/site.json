@@ -1,0 +1,834 @@
+{
+ "name": "CAD Masters",
+ "url": "https://www.cadmasters.org",
+ "phone": "+201000050300",
+ "email": "info@cadmasters.org",
+ "whatsapp": "https://wa.me/201000050300",
+ "social": {
+  "facebook": "https://www.facebook.com/CAD.MASTERS",
+  "linkedin": "https://www.linkedin.com/company/cad-masters/",
+  "instagram": "https://www.instagram.com/cad.masters",
+  "youtube": "https://www.youtube.com/@CADMASTERSegypt",
+  "x": "https://x.co/cadegypt",
+  "tiktok": "https://www.tiktok.com/@cad.masters"
+ },
+ "nav": [
+  {
+   "label": "Home",
+   "href": "/"
+  },
+  {
+   "label": "About Us",
+   "href": "/about/index",
+   "children": [
+    {
+     "label": "Accreditation, Authorizations and Cooperation",
+     "href": "/about/authorization"
+    },
+    {
+     "label": "Certificate awards & Thanking",
+     "href": "/about/award"
+    },
+    {
+     "label": "Our Clients",
+     "href": "/about/client"
+    },
+    {
+     "label": "Mega Events",
+     "href": "/about/event"
+    }
+   ]
+  },
+  {
+   "label": "Courses",
+   "href": "/courses",
+   "children": [
+    {
+     "label": "Architecture",
+     "href": "/architecture"
+    },
+    {
+     "label": "Structure & Civil",
+     "href": "/structure"
+    },
+    {
+     "label": "Mechanical & MEP",
+     "href": "/mechanical"
+    },
+    {
+     "label": "Management & Site",
+     "href": "/management"
+    },
+    {
+     "label": "BIM Tracks",
+     "href": "/bim"
+    },
+    {
+     "label": "Graphics",
+     "href": "/graphics"
+    }
+   ]
+  },
+  {
+   "label": "BIM Tracks",
+   "href": "/bim"
+  },
+  {
+   "label": "Media",
+   "href": "/media"
+  },
+  {
+   "label": "Careers",
+   "href": "/careers"
+  },
+  {
+   "label": "Contact Us",
+   "href": "/contact"
+  }
+ ],
+ "hero": [
+  {
+   "url": "/assets/media/874e0c7d-yfVn6oW6iZALkxsMTHaB3xjgGLFlc5ObDp4KBdml.avif",
+   "w": 2172,
+   "h": 724
+  },
+  {
+   "url": "/assets/media/b09bf148-cpKRFisfbcupwOee7rT4Ix43PCr0ONXfO5Iz2Zm3.avif",
+   "w": 2172,
+   "h": 724
+  },
+  {
+   "url": "/assets/media/580932b9-Lc0Fnw5jYWdSPbrVyQCCkZKvoNGUYHHFbL8cVhhW.avif",
+   "w": 2172,
+   "h": 724
+  },
+  {
+   "url": "/assets/media/5cb34503-oSbewPUDOTPujAdX4DIHJqeuNdf0Ws5R73QoYz6t.avif",
+   "w": 2172,
+   "h": 724
+  }
+ ],
+ "stats": [
+  {
+   "value": 20,
+   "label": "More than Years of Experience"
+  }
+ ],
+ "partners": [
+  {
+   "url": "/assets/media/844c5397-A33nKcty3pVKhPtIpwxJS514aIMa75W9DjuOHa9B.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/9be683b8-ZYESb2peorWQ26DAfoZlxOiivs6IF6NQ0QfuIW8T.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/6cf154ab-MXyuOnYoboVVcEIAcfjBNa1HKSogiihLKmoHFrX7.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/b328ddb0-kc7SrwJDyiGhkVzDoa69TRMMP0Qs5T7kdk6R74nF.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/f6762e33-OfgXYdrnMk8MMbLeGurt8jGhef3sRr1DcJf6eUdu.png",
+   "w": 390,
+   "h": 290
+  },
+  {
+   "url": "/assets/media/eaee9553-cAKr6QgOEQ7y50l8nuP89tb2Ab3ymooMYbD3MDy9.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/d1cf4137-FdiSBi0i2zLS6CI1WRVAlUTwrD2hcv41imWtE8jX.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/ebf8bd76-J9X62rq80aTfZl1Y8nEPmf3PSPA4JcGUzxY1GiA9.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/930d24ae-oEP9mY6fAWrbLJw5tpKobFY16qQOHxS8seUR0SUl.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/c1658900-cX5SfwP6uIPIe86Kvow7f3EUSA8iAzF9vMhRSQxt.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/d5aa7374-DExe5vUdCNAEIdk4GHr7U0Ehc9RcKs9puaPdHbUG.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/fba7416a-NCWtkwwGYZcj0ZBDu2gU6M0Nxs9Ow24UXGmVJSfg.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/844c5397-A33nKcty3pVKhPtIpwxJS514aIMa75W9DjuOHa9B.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/9be683b8-ZYESb2peorWQ26DAfoZlxOiivs6IF6NQ0QfuIW8T.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/6cf154ab-MXyuOnYoboVVcEIAcfjBNa1HKSogiihLKmoHFrX7.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/b328ddb0-kc7SrwJDyiGhkVzDoa69TRMMP0Qs5T7kdk6R74nF.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/f6762e33-OfgXYdrnMk8MMbLeGurt8jGhef3sRr1DcJf6eUdu.png",
+   "w": 390,
+   "h": 290
+  },
+  {
+   "url": "/assets/media/eaee9553-cAKr6QgOEQ7y50l8nuP89tb2Ab3ymooMYbD3MDy9.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/d1cf4137-FdiSBi0i2zLS6CI1WRVAlUTwrD2hcv41imWtE8jX.png",
+   "w": 300,
+   "h": 120
+  },
+  {
+   "url": "/assets/media/ebf8bd76-J9X62rq80aTfZl1Y8nEPmf3PSPA4JcGUzxY1GiA9.png",
+   "w": 300,
+   "h": 120
+  }
+ ],
+ "clients": [
+  {
+   "url": "/assets/media/52417004-zFHWHpNfMjbjY6L0QmDOPy1bM3gPTc8usGYwQEmY.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/17d898cb-S9DWn79qUZvdamDcHQhEYfHoH5dfUDnpIbYxqayd.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/1baf5e51-TszoMxns7MYPvNARWwGntwX0WMEZ9ZFgYOeACkQO.png",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "url": "/assets/media/88521c67-ri35NFnq2mTDrZ2cpraKI6KKzfSdNZDxznCOtthX.png",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "url": "/assets/media/84e67324-VRoBIZR2HWEjLZf8BWNcaaZNRPG26Q6uy1964KAa.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/f501748a-PGhD2TkZ61jOXG3IBzIlEHP44fsidsKUzywsaMzW.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/69540a28-TzRGEomKRLBNkq7NT9m3vnynlIuFjRCg6kxoO5MJ.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/f8888c3a-aqsNdEcspvwDPiUG65bw2lunDQv5b6EA4xdTFL6z.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/579e0a48-OcuEM83hpoB8S0JqyuTK0Q18il8i3VjEfTwf7KBL.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/96de0515-sNxDSHsmdyRurwQVYLeQrBu7GcbafKx0moBZ9GF5.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/527f7b5b-m5ugj7lb07Jl1yLDSxQ052Gr5uurz5Ids8cCBQHX.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/bffc4be3-VdKhExZLNUg2tR339CF4iIstPlMdIt6DCQ0xPYed.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/12619036-ecv1MvYXGAL2cSpa9V6cb9914THBwDSLJZ7JR3w6.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/62c7a1c0-dhr8mSwsfTvR6I7qQItYZmYh3VUmdMaqYUQrJpo7.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/85217028-eQ3N0exrVM8PhQBCDCkQLVxy8cGJKSyaV8v1SxVl.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/9e39e85b-uSxJrZG8yQQ2FCMNRTa9IPfbfTuK0q2hvCiIIkTy.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/300eae0e-RmC0OJ2koXrSwT3tvGZeN4YCUKtYgqAoQJqWncJt.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/8a08fec6-V6yDtlmQDkriO5D7fBlOzB2LM6cIkur0EHVDHoZt.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/4df23fcd-p4dfIt1drSDqpPniwQJXr1D0VqsGnWIpokMKbVt4.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/9d289781-gaidTijFekJaI262KCy7wxCbMYrWFIFMNMWR8flR.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/f063160c-U9BnubSKmzBx21H880fmo6kHHbljZkbTloV3BtAQ.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/6fb46de1-3Cs0dt6aeyuzAvjZyEDxb6f2g6vluDGW9SC3TSeO.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/cac55463-XoO1bQ44vOKBFoK2373pjxfLn3bA0QTnXPxxrIjb.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/fac485b7-zxDfMsAtDTFGx1OFJChUGf895Ce3a0ZY2fb64su1.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/9e45ff40-xPyfIhFxC0cHqobJc8LvDqzFRTj8BVcgpAKgOQPg.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/d41a37ca-EhQj87EVoSVtXkMVPxhAmzMJoQSxv79tA56arWPb.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/68a749f0-8aVbW8mDv7z37vAawLxLdzoH326B3joRWiewhPXP.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/5cc66dba-uO5HXBSo6wVMK822h4pW2cNWXuC6CuzfjQ7cKCPr.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/854aeab3-xZhkR3vd4764TAVfZz622jhAxnBTYMTJsLKgvj7X.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/1f2d9940-HqHbqjDLBxA3itiY5zvI8dBZPRqZEkCnruPfcfHm.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/35f6e432-ZXAJHAH4kYSPENleL5WDfnxox3nGb7Nr932x3hKm.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/2bae9f68-2vuozNWqq3LFZ4uBxLRPnfZ0GTBFb1OounCY0JVI.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/2b977f05-uSQqb9rg7WMGoOUt8qQRaQKzB2FKYZg9Rvr5PBgF.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/772f9335-ACL0F8lmxKRWUnKFJ6lYTyCE9eDRALhHr4nrt2iw.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/2057724c-sXpcp1GF4CIhm6vG8HBSynZH3voMvViUeO3yf5Za.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/45c446bf-FOzBoG1ioSScvQMJUZLQH4tKE4DlYm1h2b5g9BhH.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/f6547ce6-QgmxbvXpBII25a50BemfEgmeZPAnlxbklqH3Fkla.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/214b2960-I6cesM9QiqxyhDa3Qx2Ew4HvWH3I1jagZPPUXHZg.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/135eb102-q9kOR0GfunMh1ejvzHxo0KES10Ns2nAmfwFwOOIT.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/ef63b087-y2Lw55SN6crG2dPDT7gRjJL1RH2ARS9prjHlDjBP.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/9ef25d87-v6sbBMegrXrV6NgRctkjRXVEykT0N03ISHe9conU.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/af254765-DKdVnGySPyZl0qXkWL9KxWfLQpb6oPYJIoxUUTAM.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/b0e53591-jQYGiPVn2Gsyt4rZQofwrwczIQ0elETpprFr0sxj.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/e943f629-RS66g30HKoLxK0MmhNNTGN55oKIhzyi42GHfppaU.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/66b648a6-kRsPk6OpfhgDmxcxocd669ENOkNIRXtazXC8DrIT.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/a3d688b8-dNA6u5kGRZiVcF7BmTQm9PQvUYgZUughHzTCJ0vs.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/2bff59f7-nwFa0qqNZxGGw0qCmPZt8S9AAB0rbSCwQsp45skW.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/7d61874d-rSHN1VsY4aVafCqxbealNS2SAVxshMqaA8n5XpNq.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/0dec0140-bwNNF9dfAdb4xGDFnSc84TtIR7BbqkH6rLv21pkE.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/771f85c0-am7DNG73yuum6gH1PuC5n7HftTwDwWK8mMmGxpun.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/1586f4e5-dA50dfCFDoBMqMjvut5SAZUpeB3Gywn92N0mY1Qt.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/6ea0faf3-drIHjY2s99zL35wvMwytsUHgVQ9EmdwycfyFC7WP.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/cc0066e6-pQDi4rxbpg52m3GOfqIZ6kjR5EsUgdl67yvwopMD.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/1db1ea0a-ucKonBO5MoOSAjDG8Yr66HIouz5yHbTo677Z3MFV.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/9cc2bbec-arSurJPaLCZbgPUKpReXXoyP1ZmVyU0pnWvUJnai.png",
+   "w": 225,
+   "h": 225
+  },
+  {
+   "url": "/assets/media/93e17bd8-AVW0iRcTZlb0uUSjPepz6mDss6OkRBxePV613G3S.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/d92833ba-GfHrdsWFBIPIenzvz0ORW4g3tJGqwQbOXgYjjpqj.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/6df8dd97-sZpWVmjZP2bJaqchwq0EU50CBQ8YdXLpejhH9bmM.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/ec8040cc-x6RWroSh99A9lcQcmoAvz1THbEntXKuGYrZgTXSf.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/68591e28-POXkLhmaHR8RFbpxVVXUjlRNZVSkQAF4oDAIsHjS.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/aa13d23d-A0DV0LKnT46Xh46gFW4MvYeM6dEcFgjmwiYKeJAU.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/e0f9e88e-KtUHXBqjUvpiZGqRypj7v9QzXIVjv4H5IOeg3Fu0.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/737af11b-tOk8OKxkR9JiRI7MlO90TVjtDyHcWy0gdTqlI95F.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/636bf8a7-dGHuunEK3ec6d4gJrQrA6bhaLBTC1DTVvRpU7QzL.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/1b2b636f-Yi3V9uTZYADR5qPdYDyGiY5HDSvAiFJ3TDLMjej7.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/0ef47fc1-vh3JK0VBvnLHLZLYZznhYQlcLoFFqj5XhbMAEwMN.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/344d028c-BOgq4AAsNZMLkCMGaczM5v8DOPi5QKvm7G1LY8Gn.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/f37137bf-0QaNxX01h4GSPPhBu8gCyGigVZJMvBNN3upgPZAN.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/5b0ac9d1-UGEg1Uvw5L58iTf1G8f36qgwLh7GVieq4DbD13N2.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/caf46adb-ayrrovJs0JFdjsy2RI8C1zeiDKvtifX8fs36kMgg.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/30ce1600-513Ogp9HUTC31qQAoSnK9V6j9vh4PW54igo5Aloo.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/8030aa06-8sGy0SKEWIceSUgOGl5qb6wOIxbRIb5XAZSMJKRC.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/85326fff-6X2oS5iAjtbIPxDlgbDR7QzhK1cHypyNVufpVwqq.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/c87b75ed-ZrJdf7EKVb6c3AJN5t3bYRSmCEYoWuSurgmxn43o.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/12d0a4ce-OmY4ZarxuWQVgfkxHCLz679yGcaNm79adE3Ibalv.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/d6cf0bf4-UHm7Wsj3NovWhuI0CLdjGq5TyeMmzawVNtqKURAr.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/d94b3197-cyzrVkQ10MHgE7KXOFwLELWL3TWjGS7wmeuLH1WL.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/c3552c98-7CQ9o1QjnJ1sUl4AuTIi58V0Qbrm4IHwBbnSAEbY.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/0553ee4c-Ia5r4FotcnC861NslHZY4Y7vQr2EyCD5pxjgISu3.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/e4431de1-oJPow1npGt0mC5eYpbGLe8VogNuJVxhICuJm5Htu.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/70c5a1c7-umAL6XbNWjYn5iaJz5xcs3oHTjgvaH2hLM3pUKbP.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/19d16d46-p3VwYBL61rFHrzIGN7wrfNFH0Frt0P5BDBLcNPUt.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/d110a68e-8wceiDlEl3J3c78OErcCKWTjLEhaSrYmOmb7b8JT.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/5807f7d0-INBewYVpd33zBfCQuXW5nxhnNhdkQAlVoDLBYinx.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/dc1adaa6-K0PEolS7T2N0tkEF5a4DVuLsiGuKvt0cD1EcYLOR.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/b9ec9407-hkiSEZVnUymiiHqlvsnmWvKSv2PtszuRNkRTpCjN.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/83df4d0f-WuFIa7p81jgKBGxQYVrvoPXHkEak7O1PYjPuAgJE.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/d6df4a1e-rYn9XiIgqIhFs4xyPejNnLBw0jBPdQuDQf10nYCw.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/1d9f92a9-v8Hp599E71BxZNE3XbdsIfAvuFi3LL65OzrKH5f2.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/52417004-zFHWHpNfMjbjY6L0QmDOPy1bM3gPTc8usGYwQEmY.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/17d898cb-S9DWn79qUZvdamDcHQhEYfHoH5dfUDnpIbYxqayd.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/1baf5e51-TszoMxns7MYPvNARWwGntwX0WMEZ9ZFgYOeACkQO.png",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "url": "/assets/media/88521c67-ri35NFnq2mTDrZ2cpraKI6KKzfSdNZDxznCOtthX.png",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "url": "/assets/media/84e67324-VRoBIZR2HWEjLZf8BWNcaaZNRPG26Q6uy1964KAa.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/f501748a-PGhD2TkZ61jOXG3IBzIlEHP44fsidsKUzywsaMzW.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/69540a28-TzRGEomKRLBNkq7NT9m3vnynlIuFjRCg6kxoO5MJ.png",
+   "w": 290,
+   "h": 180
+  },
+  {
+   "url": "/assets/media/f8888c3a-aqsNdEcspvwDPiUG65bw2lunDQv5b6EA4xdTFL6z.png",
+   "w": 290,
+   "h": 180
+  }
+ ],
+ "branches": [
+  {
+   "name": "Cairo - Nasr City",
+   "address": "2 Hassan Afify St., behind mahgub Makram Ebeid.",
+   "map": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20502%20282%22%3E%3Crect%20width%3D%22502%22%20height%3D%22282%22%20fill%3D%22%23d1d5db%22%2F%3E%3Cpath%20d%3D%22M0%200L502%20282M502%200L0%20282%22%20stroke%3D%22%23cbd5e1%22%20stroke-width%3D%222%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22251.0%22%20y%3D%22149.7%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2226%22%20fill%3D%22%236b7280%22%20stroke%3D%22%23d1d5db%22%20stroke-width%3D%226%22%20paint-order%3D%22stroke%22%3EEMBED%20502%C3%97282%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+   "name": "Cairo - Downtown",
+   "address": "Emad El-Deen St. - Ramses - Engineering Syndicate.",
+   "map": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20502%20282%22%3E%3Crect%20width%3D%22502%22%20height%3D%22282%22%20fill%3D%22%23d1d5db%22%2F%3E%3Cpath%20d%3D%22M0%200L502%20282M502%200L0%20282%22%20stroke%3D%22%23cbd5e1%22%20stroke-width%3D%222%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22251.0%22%20y%3D%22149.7%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2226%22%20fill%3D%22%236b7280%22%20stroke%3D%22%23d1d5db%22%20stroke-width%3D%226%22%20paint-order%3D%22stroke%22%3EEMBED%20502%C3%97282%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+   "name": "Alex - Smouha",
+   "address": "8,50 Street, off Mostafa Kamel Street, Tayseer Tower.",
+   "map": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20502%20282%22%3E%3Crect%20width%3D%22502%22%20height%3D%22282%22%20fill%3D%22%23d1d5db%22%2F%3E%3Cpath%20d%3D%22M0%200L502%20282M502%200L0%20282%22%20stroke%3D%22%23cbd5e1%22%20stroke-width%3D%222%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22251.0%22%20y%3D%22149.7%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2226%22%20fill%3D%22%236b7280%22%20stroke%3D%22%23d1d5db%22%20stroke-width%3D%226%22%20paint-order%3D%22stroke%22%3EEMBED%20502%C3%97282%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+   "name": "Saudi Arabia",
+   "address": "Digital City, Riyadh, KSA.",
+   "map": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20502%20282%22%3E%3Crect%20width%3D%22502%22%20height%3D%22282%22%20fill%3D%22%23d1d5db%22%2F%3E%3Cpath%20d%3D%22M0%200L502%20282M502%200L0%20282%22%20stroke%3D%22%23cbd5e1%22%20stroke-width%3D%222%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22251.0%22%20y%3D%22149.7%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2226%22%20fill%3D%22%236b7280%22%20stroke%3D%22%23d1d5db%22%20stroke-width%3D%226%22%20paint-order%3D%22stroke%22%3EEMBED%20502%C3%97282%3C%2Ftext%3E%3C%2Fsvg%3E"
+  }
+ ],
+ "legal": [
+  {
+   "label": "Terms & Conditions",
+   "href": "/terms-and-conditions"
+  },
+  {
+   "label": "Privacy Policy",
+   "href": "/privacy-policy"
+  },
+  {
+   "label": "Refund Policy",
+   "href": "/refund-policy"
+  }
+ ],
+ "explore": [
+  {
+   "label": "About",
+   "href": "/about"
+  },
+  {
+   "label": "Courses",
+   "href": "/courses"
+  },
+  {
+   "label": "Authorizations",
+   "href": "/authorization"
+  },
+  {
+   "label": "Awards",
+   "href": "/about/certificate"
+  },
+  {
+   "label": "Our Clients",
+   "href": "/client"
+  },
+  {
+   "label": "Events",
+   "href": "/media"
+  }
+ ],
+ "footerNote": "Learn to Earn CAD MASTERS is a specialized company in training, technical support and services for engineering and graphics software. From 2007 till now. Explore About Courses Authorizations Awards Our Clients Events Contact Us Head Branch 2 Hassan Afify St.-Makram Ebeid, Nasr City Got Questions? Ca",
+ "popular": [
+  "ai-in-action",
+  "introduction-to-construction-contracts-review-ccr",
+  "matlab-for-engineering-applications",
+  "csi-diploma-sap2000-etabs-safe-csi-column",
+  "archviz",
+  "bim-construction-technical-office-structure"
+ ],
+ "homeAboutHtml": "",
+ "events": [
+  {
+   "title": "asdasd",
+   "image": {
+    "url": "/assets/media/68671bad-TFBV7c86HqDYmzd9oMaJ6r6h1TGcRqQ50ajVfFod.png",
+    "w": 71,
+    "h": 36
+   },
+   "href": "/media/albums/asdasd"
+  },
+  {
+   "title": "Rvit course",
+   "image": {
+    "url": "/assets/media/efe243ab-ZbRd5FgLRlGCvwspd82gUnRJnpDuKM1JCRfjDO01.jpg",
+    "w": 2048,
+    "h": 2048
+   },
+   "href": "/media/albums/rvit-course"
+  }
+ ],
+ "catalog": [
+  "ai-in-action",
+  "introduction-to-construction-contracts-review-ccr",
+  "matlab-for-engineering-applications",
+  "csi-diploma-sap2000-etabs-safe-csi-column",
+  "archviz",
+  "bim-construction-technical-office-structure",
+  "bim-construction-technical-office-mep",
+  "bim-construction-technical-office-architecture",
+  "business-for-designers-&-engineers",
+  "power-bi",
+  "3d-architecture-visualization-track-using-sketchup-&-more...",
+  "revit-architecture-professional",
+  "technical-drawing-using-autocad",
+  "corona",
+  "autocad-2d",
+  "rhinoceros-&-grasshoppers",
+  "revit-architecture-expert",
+  "photoshop-in-architectural-visualization",
+  "architecture-finishing",
+  "ai-architecture",
+  "3ds-max-&-v-ray-for-architecture",
+  "revit-structure-professional",
+  "tekla-structures-steel",
+  "technical-office",
+  "infrastructure-diploma",
+  "autocad-civil-3d",
+  "revit-mep",
+  "fusion-360",
+  "solidworks",
+  "navisworks",
+  "primavera",
+  "pmp",
+  "motion-graphic-track",
+  "graphic-designer-track"
+ ]
+}

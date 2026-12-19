@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import CourseCard from '../components/CourseCard.astro';
+import { CATS } from '../lib/data';
+
+export function getStaticPaths() {
+  return CATS.map((cat) => ({ params: { category: cat.slug }, props: { cat } }));
+}
+
+const { cat } = Astro.props;
+const heading = cat.breadcrumb || cat.title;
+const title = `${heading} | CAD Masters`;
+const desc = `CAD Masters ${cat.title} training courses in Egypt — browse all ${cat.title} course tracks, batches and prices.`;
+---
+
+<BaseLayout title={title} description={desc} path={`/${cat.slug}`}>
+  <PageHero
+    title={heading}
+    crumbs={[{ label: 'Home', href: '/' }, { label: 'Courses', href: '/courses' }, { label: heading }]}
+  />
+  <section class="section" aria-labelledby="cat-courses">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6">
+      <h2 id="cat-courses" class="sr-only">Courses in {heading}</h2>
+      <p class="mb-8 text-sm font-medium text-slate-500">
+        {cat.courses.length} course{cat.courses.length === 1 ? '' : 's'} in this track
+      </p>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        {
+          cat.courses.map((slug: string, i: number) => (
+            <div class="reveal">
+              <CourseCard slug={slug} eager={i < 4} />
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+</BaseLayout>

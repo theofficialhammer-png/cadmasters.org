@@ -1,0 +1,63 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {
+  course: any;
+}
+const { course } = Astro.props;
+const batches = course.batches ?? [];
+---
+
+<section class="section" aria-labelledby="batches-heading">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <h2 id="batches-heading" class="section-title mb-6">Available Batches</h2>
+    {
+      batches.length ? (
+        <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-sm">
+          <table class="w-full min-w-[720px] border-collapse text-sm">
+            <thead>
+              <tr class="bg-navy text-left text-white">
+                <th class="px-4 py-3 font-semibold">Start &amp; End Date</th>
+                <th class="px-4 py-3 font-semibold">Status</th>
+                <th class="px-4 py-3 font-semibold">Branch</th>
+                <th class="px-4 py-3 font-semibold">Days</th>
+                <th class="px-4 py-3 font-semibold">Price</th>
+                <th class="px-4 py-3 font-semibold text-right">Register</th>
+              </tr>
+            </thead>
+            <tbody>
+              {batches.map((b: any) => (
+                <tr class="border-t border-slate-200 odd:bg-white even:bg-cream/60">
+                  <td class="px-4 py-3 font-medium text-navy">{b.dates}</td>
+                  <td class="px-4 py-3">
+                    <span
+                      class:list={[
+                        'inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-bold',
+                        b.status.toLowerCase() === 'active' ? 'bg-green-100 text-green-800' : 'bg-slate-100 text-slate-600',
+                      ]}
+                    >
+                      <span class:list={['h-1.5 w-1.5 rounded-full', b.status.toLowerCase() === 'active' ? 'bg-green-500' : 'bg-slate-400']} />
+                      {b.status}
+                    </span>
+                  </td>
+                  <td class="px-4 py-3">{b.branch}</td>
+                  <td class="px-4 py-3">{b.days}</td>
+                  <td class="px-4 py-3 font-semibold text-brand">{b.price}</td>
+                  <td class="px-4 py-3 text-right">
+                    <a href={b.register} target="_blank" rel="noopener noreferrer" class="btn-brand !px-4 !py-1.5 !text-xs">
+                      Register <Icon name="external" class="h-3 w-3" />
+                    </a>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ) : (
+        <div class="rounded-xl border border-dashed border-slate-300 bg-cream p-8 text-center text-sm font-medium text-slate-500">
+          No upcoming batches are scheduled for this course yet — <a href="/contact" class="font-semibold text-accent underline">contact us</a> to ask about the next start date.
+        </div>
+      )
+    }
+  </div>
+</section>

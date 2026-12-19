@@ -1,0 +1,310 @@
+{
+ "/": {
+  "title": "Engineering & BIM Training in Egypt | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/about/authorization": {
+  "title": "Authorizations & Certificates | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/about/award": {
+  "title": "Certificate awards | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/about/certificate": {
+  "title": "Certificates | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/about/client": {
+  "title": "Clients | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/about/index": {
+  "title": "About Us | CAD Masters",
+  "desc": "Learn about CAD Masters, a leading CAD & BIM training and engineering solutions company since 2007, providing professional training, technical support, and consulting in Egypt and Gulf countries."
+ },
+ "/architecture": {
+  "title": "Architecture Courses & BIM Training in Egypt | CAD Masters",
+  "desc": "Explore professional architecture courses and BIM training in Egypt. Learn AutoCAD, Revit Architecture, 3ds Max, and more with CAD Masters."
+ },
+ "/bim": {
+  "title": "BIM Tracks | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/careers": {
+  "title": "Careers | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/contact": {
+  "title": "Contact Us | CAD Masters",
+  "desc": "Contact CAD Masters for inquiries, support, or questions. We are here to assist you in Cairo, Alexandria, Riyadh, and online."
+ },
+ "/courses": {
+  "title": "Engineering & BIM Training in Egypt | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/29": {
+  "title": "Graphic Designer Track | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/30": {
+  "title": "Motion Graphic Track | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/33": {
+  "title": "PMP | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/34": {
+  "title": "Primavera | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/35": {
+  "title": "Navisworks | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/36": {
+  "title": "Solidworks | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/37": {
+  "title": "Fusion 360 | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/38": {
+  "title": "Revit MEP Professional | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/39": {
+  "title": "AutoCAD Civil 3D | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/3d-architecture-visualization-track-using-sketchup-&-more...": {
+  "title": "3D Architecture Visualization Track (Using SketchUp & AI) | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/3ds-max-&-v-ray-for-architecture": {
+  "title": "3ds Max Architectural Visualization | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/40": {
+  "title": "Infrastructure Diploma | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/41": {
+  "title": "Technical Office | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/42": {
+  "title": "Tekla Structures (Steel) | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/44": {
+  "title": "3ds Max Architectural Visualization | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/46": {
+  "title": "AI Architecture | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/47": {
+  "title": "Architecture Finishing | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/48": {
+  "title": "Photoshop in Architectural Visualization | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/54": {
+  "title": "AutoCAD 2D | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/59": {
+  "title": "Power BI | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/61": {
+  "title": "BIM Construction Technical Office (Architecture) | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/62": {
+  "title": "BIM Construction Technical Office (MEP) | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/63": {
+  "title": "BIM Construction Technical Office (Structure) | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/ai-architecture": {
+  "title": "AI Architecture | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/ai-in-action": {
+  "title": "Ai in Action | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/architecture-finishing": {
+  "title": "Architecture Finishing | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/archviz": {
+  "title": "ArchViz | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/autocad-2d": {
+  "title": "AutoCAD 2D | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/autocad-civil-3d": {
+  "title": "AutoCAD Civil 3D | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/bim-construction-technical-office-architecture": {
+  "title": "BIM Construction Technical Office (Architecture) | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/bim-construction-technical-office-mep": {
+  "title": "BIM Construction Technical Office (MEP) | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/bim-construction-technical-office-structure": {
+  "title": "BIM Construction Technical Office (Structure) | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/business-for-designers-&-engineers": {
+  "title": "Business for Designers & Engineers | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/corona": {
+  "title": "Corona | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/csi-diploma-sap2000-etabs-safe-csi-column": {
+  "title": "CSI Diploma SAP2000, Etabs, Safe, CSI Column | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/fusion-360": {
+  "title": "Fusion 360 | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/graphic-designer-track": {
+  "title": "Graphic Designer Track | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/infrastructure-diploma": {
+  "title": "Infrastructure Diploma | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/introduction-to-construction-contracts-review-ccr": {
+  "title": "Introduction to Construction Contracts Review (CCR) | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/matlab-for-engineering-applications": {
+  "title": "MATLAB for Engineering Applications | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/motion-graphic-track": {
+  "title": "Motion Graphic Track | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/navisworks": {
+  "title": "Navisworks | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/photoshop-in-architectural-visualization": {
+  "title": "Photoshop in Architectural Visualization | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/pmp": {
+  "title": "PMP | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/power-bi": {
+  "title": "Power BI | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/primavera": {
+  "title": "Primavera | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/revit-architecture-expert": {
+  "title": "Revit Architecture Expert | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/revit-architecture-professional": {
+  "title": "Revit Architecture Professional | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/revit-mep": {
+  "title": "Revit MEP Professional | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/revit-structure-professional": {
+  "title": "Revit Structure Professional | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/rhinoceros-&-grasshoppers": {
+  "title": "Rhinoceros & Grasshoppers | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/solidworks": {
+  "title": "Solidworks | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/technical-drawing-using-autocad": {
+  "title": "Technical Drawing Using AutoCAD | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/technical-office": {
+  "title": "Technical Office | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/courses/tekla-structures-steel": {
+  "title": "Tekla Structures (Steel) | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/electrical": {
+  "title": "Engineering & BIM Training in Egypt | CAD Masters",
+  "desc": "Professional Electrical Engineering courses in Egypt. Learn electrical design, AutoCAD, Revit MEP, and electrical systems with CAD Masters."
+ },
+ "/graphics": {
+  "title": "Engineering & BIM Training in Egypt | CAD Masters",
+  "desc": "Professional Graphics courses in Egypt. Learn 3ds Max, Photoshop, Illustrator, and other design software with CAD Masters."
+ },
+ "/management": {
+  "title": "Management Courses | CAD Masters",
+  "desc": "Professional Management courses in Egypt. Learn Project Management, Leadership, Construction Management, and other management skills with CAD Masters."
+ },
+ "/mechanical": {
+  "title": "Mechanical Courses | CAD Masters",
+  "desc": "Professional Mechanical courses in Egypt. Learn AutoCAD, SolidWorks, Revit MEP, and other mechanical design and engineering skills with CAD Masters."
+ },
+ "/media": {
+  "title": "Media & Events | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/media/albums/asdasd": {
+  "title": "Media | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/media/albums/rvit-course": {
+  "title": "Media | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/privacy-policy": {
+  "title": "Privecy Policies | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/refund-policy": {
+  "title": "Refund Policy | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ },
+ "/structure": {
+  "title": "Structure & Civil Courses | CAD Masters",
+  "desc": "Professional Structure courses in Egypt. Learn Structural Engineering, ETABS, SAP2000, Revit Structure, and other structural design and analysis skills with CAD Masters."
+ },
+ "/terms-and-conditions": {
+  "title": "Terms & Conditions | CAD Masters",
+  "desc": "CAD Masters is a market leader in software training for engineers in Egypt and the Gulf area, providing BIM professional training."
+ }
+}

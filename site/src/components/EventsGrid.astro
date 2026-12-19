@@ -1,0 +1,38 @@
+---
+import Icon from './Icon.astro';
+import { S } from '../lib/data';
+
+const events = S.events ?? [];
+---
+
+<section class="section" aria-labelledby="events-heading">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <h2 id="events-heading" class="section-title mb-2">Media &amp; Events</h2>
+    <p class="mb-8 text-sm text-slate-500">Galleries from our courses, graduations and events.</p>
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        events.map((e: any) => (
+          <a href={e.href} class="card group overflow-hidden">
+            <div class="aspect-[16/10] overflow-hidden bg-cream">
+              {e.image && (
+                <img
+                  src={e.image.url}
+                  alt={e.title}
+                  width={e.image.w}
+                  height={e.image.h}
+                  loading="lazy"
+                  decoding="async"
+                  class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+                />
+              )}
+            </div>
+            <div class="flex items-center justify-between p-5">
+              <h3 class="text-base font-semibold text-navy group-hover:text-brand">{e.title}</h3>
+              <Icon name="arrow-right" class="h-4 w-4 text-accent" />
+            </div>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,102 @@
+[
+ {
+  "source": "/courses/29",
+  "destination": "/courses/graphic-designer-track"
+ },
+ {
+  "source": "/courses/30",
+  "destination": "/courses/motion-graphic-track"
+ },
+ {
+  "source": "/courses/33",
+  "destination": "/courses/pmp"
+ },
+ {
+  "source": "/courses/34",
+  "destination": "/courses/primavera"
+ },
+ {
+  "source": "/courses/35",
+  "destination": "/courses/navisworks"
+ },
+ {
+  "source": "/courses/36",
+  "destination": "/courses/solidworks"
+ },
+ {
+  "source": "/courses/37",
+  "destination": "/courses/fusion-360"
+ },
+ {
+  "source": "/courses/38",
+  "destination": "/courses/revit-mep"
+ },
+ {
+  "source": "/courses/39",
+  "destination": "/courses/autocad-civil-3d"
+ },
+ {
+  "source": "/courses/40",
+  "destination": "/courses/infrastructure-diploma"
+ },
+ {
+  "source": "/courses/41",
+  "destination": "/courses/technical-office"
+ },
+ {
+  "source": "/courses/42",
+  "destination": "/courses/tekla-structures-steel"
+ },
+ {
+  "source": "/courses/44",
+  "destination": "/courses/3ds-max-&-v-ray-for-architecture"
+ },
+ {
+  "source": "/courses/46",
+  "destination": "/courses/ai-architecture"
+ },
+ {
+  "source": "/courses/47",
+  "destination": "/courses/architecture-finishing"
+ },
+ {
+  "source": "/courses/48",
+  "destination": "/courses/photoshop-in-architectural-visualization"
+ },
+ {
+  "source": "/courses/54",
+  "destination": "/courses/autocad-2d"
+ },
+ {
+  "source": "/courses/59",
+  "destination": "/courses/power-bi"
+ },
+ {
+  "source": "/courses/61",
+  "destination": "/courses/bim-construction-technical-office-architecture"
+ },
+ {
+  "source": "/courses/62",
+  "destination": "/courses/bim-construction-technical-office-mep"
+ },
+ {
+  "source": "/courses/63",
+  "destination": "/courses/bim-construction-technical-office-structure"
+ },
+ {
+  "source": "/about",
+  "destination": "/about/index"
+ },
+ {
+  "source": "/authorization",
+  "destination": "/about/authorization"
+ },
+ {
+  "source": "/certificate",
+  "destination": "/about/certificate"
+ },
+ {
+  "source": "/client",
+  "destination": "/about/client"
+ }
+]

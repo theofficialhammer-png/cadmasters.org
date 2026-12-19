@@ -1,0 +1,78 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import WhatsAppFloat from '../components/WhatsAppFloat.astro';
+import { S } from '../lib/data';
+
+interface Props {
+  title: string;
+  description?: string;
+  path?: string;
+}
+const { title, description = 'CAD Masters — Learn to Earn. Engineering, BIM and graphics training in Egypt.', path = '/' } = Astro.props;
+const canonical = S.url + (path === '/' ? '/' : path);
+const desc = description || 'CAD Masters — Learn to Earn. Engineering, BIM and graphics training in Egypt.';
+
+const orgJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'EducationalOrganization',
+  name: 'CAD Masters',
+  url: S.url,
+  logo: S.url + '/assets/media/0bee0949-CAD_Master_Black.png',
+  telephone: S.phone,
+  email: S.email,
+  sameAs: Object.values(S.social || {}),
+  address: (S.branches || []).map((b: any) => ({
+    '@type': 'PostalAddress',
+    streetAddress: b.address,
+    addressLocality: b.name,
+    addressCountry: b.name.includes('Saudi') ? 'SA' : 'EG',
+  })),
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={desc} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favic32_32.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favic96_96.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CAD Masters" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={S.url + '/assets/media/0bee0949-CAD_Master_Black.png'} />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json" set:html={JSON.stringify(orgJsonLd)} />
+  </head>
+  <body class="flex min-h-screen flex-col">
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <Header />
+    <main id="main" class="flex-1">
+      <slot />
+    </main>
+    <Footer />
+    <WhatsAppFloat />
+    <script>
+      // scroll reveal (respects reduced motion via CSS)
+      const io = new IntersectionObserver(
+        (entries) => {
+          for (const e of entries) {
+            if (e.isIntersecting) {
+              e.target.classList.add('is-visible');
+              io.unobserve(e.target);
+            }
+          }
+        },
+        { rootMargin: '0px 0px -40px 0px' }
+      );
+      document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+    </script>
+  </body>
+</html>

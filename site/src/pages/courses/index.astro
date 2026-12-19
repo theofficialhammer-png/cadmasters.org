@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import CoursesExplorer from '../../components/CoursesExplorer.astro';
+import { S } from '../lib/data';
+
+const title = 'All Courses | CAD Masters';
+const desc =
+  'Browse all CAD Masters training courses — architecture, structure, mechanical, MEP, electrical, BIM, management and graphics tracks in Egypt.';
+---
+
+<BaseLayout title={title} description={desc} path="/courses">
+  <PageHero title="All Courses" crumbs={[{ label: 'Home', href: '/' }, { label: 'Courses' }]} />
+  <CoursesExplorer />
+</BaseLayout>

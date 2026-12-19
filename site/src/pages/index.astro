@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HeroCarousel from '../components/HeroCarousel.astro';
+import Stats from '../components/Stats.astro';
+import CourseCard from '../components/CourseCard.astro';
+import LogoStrip from '../components/LogoStrip.astro';
+import Icon from '../components/Icon.astro';
+import { S, PAGES, pageMeta } from '../lib/data';
+
+const meta = pageMeta('/');
+const popular = S.popular ?? [];
+---
+
+<BaseLayout title={meta.title} description={meta.desc} path="/">
+  <HeroCarousel />
+
+  <section class="section" aria-labelledby="home-about">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6">
+      <h2 id="home-about" class="sr-only">About CAD Masters</h2>
+      <div class="prose-cad" set:html={PAGES['/'].body} />
+    </div>
+  </section>
+
+  <Stats />
+
+  <section class="section bg-cream" aria-labelledby="popular-heading">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6">
+      <p class="section-eyebrow mb-2 text-center">Learn to Earn</p>
+      <h2 id="popular-heading" class="section-title mb-10 text-center">Our Popular Courses</h2>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          popular.map((slug: string, i: number) => (
+            <div class="reveal">
+              <CourseCard slug={slug} eager={i < 3} />
+            </div>
+          ))
+        }
+      </div>
+      <div class="mt-10 text-center">
+        <a href="/courses" class="btn-navy">
+          View All Courses <Icon name="arrow-right" class="h-4 w-4" />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <LogoStrip title="Meet Our Partners" images={S.partners} marquee />
+  <LogoStrip title="CAD Masters Clients" images={S.clients} />
+</BaseLayout>

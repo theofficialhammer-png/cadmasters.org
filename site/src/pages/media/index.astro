@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import EventsGrid from '../../components/EventsGrid.astro';
+import { pageMeta } from '../../lib/data';
+
+const meta = pageMeta('/media');
+const title = meta.title || 'Media | CAD Masters';
+---
+
+<BaseLayout title={title} description={meta.desc} path="/media">
+  <PageHero
+    title="Media & Events"
+    crumbs={[{ label: 'Home', href: '/' }, { label: 'Media' }]}
+  />
+  <EventsGrid />
+</BaseLayout>

@@ -1,0 +1,39 @@
+---
+import Icon from './Icon.astro';
+import { bySlug, categoryOf, priceOf } from '../lib/data';
+
+interface Props {
+  slug: string;
+  eager?: boolean;
+}
+const { slug, eager = false } = Astro.props;
+const c = bySlug[slug];
+const category = c?.category || categoryOf(slug);
+const price = c ? priceOf(c) : null;
+---
+
+<a href={`/courses/${slug}`} class="card group flex flex-col overflow-hidden">
+  <div class="relative aspect-[16/10] overflow-hidden bg-cream">
+    {c?.image && (
+      <img
+        src={c.image.url}
+        alt={c.title}
+        width={c.image.w}
+        height={c.image.h}
+        loading={eager ? 'eager' : 'lazy'}
+        decoding="async"
+        class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+      />
+    )}
+  </div>
+  <div class="flex flex-1 flex-col p-5">
+    {category && <span class="pill mb-2.5 self-start">{category}</span>}
+    <h3 class="mb-1.5 text-base font-semibold leading-snug text-navy group-hover:text-brand">{c?.title ?? slug}</h3>
+    <div class="mt-auto flex items-center justify-between pt-3">
+      {price ? <span class="text-sm font-bold text-brand">{price}</span> : <span class="text-xs font-medium text-slate-400">See schedule</span>}
+      <span class="inline-flex items-center gap-1 text-xs font-semibold text-accent">
+        View details <Icon name="arrow-right" class="h-3.5 w-3.5" />
+      </span>
+    </div>
+  </div>
+</a>

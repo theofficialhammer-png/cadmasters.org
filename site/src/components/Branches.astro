@@ -1,0 +1,39 @@
+---
+import Icon from './Icon.astro';
+import { S } from '../lib/data';
+
+const branches = S.branches ?? [];
+---
+
+<section class="section" aria-labelledby="branches-heading">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <h2 id="branches-heading" class="section-title mb-2">Our Branches</h2>
+    <p class="mb-8 text-sm text-slate-500">Visit any of our training centers across Egypt and Saudi Arabia.</p>
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      {
+        branches.map((b: any) => (
+          <article class="card flex flex-col p-6">
+            <h3 class="mb-2 text-base font-bold text-navy">{b.name}</h3>
+            <p class="mb-4 flex-1 text-sm leading-relaxed text-slate-600">{b.address}</p>
+            {b.map && (
+              <details class="map-facade group" data-src={b.map}>
+                <summary class="cursor-pointer list-none">
+                  <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:underline">
+                    <Icon name="map-pin" class="h-4 w-4" /> Load map
+                  </span>
+                </summary>
+                <iframe
+                  src={b.map}
+                  title={`Map — ${b.name}`}
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  class="mt-4 h-56 w-full rounded-lg border border-slate-200"
+                />
+              </details>
+            )}
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>
