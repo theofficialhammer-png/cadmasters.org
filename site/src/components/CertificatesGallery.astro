@@ -1,0 +1,39 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {
+  course: any;
+}
+const { course } = Astro.props;
+const certs = course.certificates ?? [];
+---
+
+{certs.length > 0 && (
+  <section class="section bg-cream" aria-labelledby="certs-heading">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6">
+      <h2 id="certs-heading" class="section-title mb-2">Course Certificates</h2>
+      <p class="mb-8 text-sm text-slate-500">Sample certificates awarded for this course.</p>
+      <div class="grid gap-6 sm:grid-cols-2">
+        {certs.map((c: any) => (
+          <figure class="card overflow-hidden">
+            {c.link ? (
+              <a href={c.link} target="_blank" rel="noopener noreferrer" class="block">
+                <img src={c.image.url} alt={c.alt || 'Course certificate'} width={c.image.w} height={c.image.h} loading="lazy" decoding="async" class="aspect-[16/10] w-full object-cover" />
+              </a>
+            ) : (
+              <img src={c.image.url} alt={c.alt || 'Course certificate'} width={c.image.w} height={c.image.h} loading="lazy" decoding="async" class="aspect-[16/10] w-full object-cover" />
+            )}
+            <figcaption class="flex items-center justify-between px-5 py-3 text-xs font-medium text-slate-500">
+              <span>{c.alt || 'Course certificate'}</span>
+              {c.link && (
+                <a href={c.link} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-accent hover:underline">
+                  Open <Icon name="external" class="h-3 w-3" />
+                </a>
+              )}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+)}

@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+---
+
+<BaseLayout title="Page Not Found | CAD Masters" description="The page you are looking for could not be found." path="/404">
+  <section class="section">
+    <div class="mx-auto max-w-3xl px-4 py-16 text-center sm:px-6">
+      <p class="text-7xl font-extrabold text-brand">404</p>
+      <h1 class="mt-4 text-2xl font-bold text-navy sm:text-3xl">Page not found</h1>
+      <p class="mx-auto mt-3 max-w-md text-sm leading-relaxed text-slate-600">
+        The page you are looking for may have been moved or no longer exists. Browse our courses to find what you need.
+      </p>
+      <div class="mt-8 flex flex-wrap justify-center gap-3">
+        <a href="/" class="btn-navy">Go to Homepage</a>
+        <a href="/courses" class="btn-brand">
+          Browse Courses <Icon name="arrow-right" class="h-4 w-4" />
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

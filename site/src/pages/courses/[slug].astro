@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import CourseDetailHeader from '../../components/CourseDetailHeader.astro';
+import BatchesTable from '../../components/BatchesTable.astro';
+import CertificatesGallery from '../../components/CertificatesGallery.astro';
+import CourseExtras from '../../components/CourseExtras.astro';
+import { COURSES, bySlug, categoryOf } from '../../lib/data';
+
+export function getStaticPaths() {
+  return COURSES.map((course) => ({ params: { slug: course.slug }, props: { course } }));
+}
+
+const { course } = Astro.props;
+const category = course.category || categoryOf(course.slug);
+const title = `${course.title} | CAD Masters`;
+const desc =
+  (course.aboutHtml || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 155) ||
+  `Learn ${course.title} at CAD Masters${category ? ` — ${category} training` : ''} in Egypt. View batches, prices and register online.`;
+---
+
+<BaseLayout title={title} description={desc} path={`/courses/${course.slug}`}>
+  <PageHero
+    title={course.title}
+    crumbs={[
+      { label: 'Home', href: '/' },
+      { label: 'Courses', href: '/courses' },
+      { label: course.title },
+    ]}
+  />
+  <CourseDetailHeader course={course} />
+  <BatchesTable course={course} />
+  <CertificatesGallery course={course} />
+  <CourseExtras course={course} />
+</BaseLayout>

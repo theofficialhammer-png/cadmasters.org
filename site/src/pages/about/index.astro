@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import { PAGES, pageMeta } from '../../lib/data';
+
+const meta = pageMeta('/about/index');
+const page = PAGES['/about/index'];
+const heading = page?.breadcrumb || 'About Us';
+const title = meta.title || `${heading} | CAD Masters`;
+---
+
+<BaseLayout title={title} description={meta.desc} path="/about/index">
+  <PageHero
+    title={heading}
+    crumbs={[{ label: 'Home', href: '/' }, { label: 'About Us' }]}
+  />
+  <section class="section">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6">
+      <div class="prose-cad" set:html={page?.body} />
+    </div>
+  </section>
+</BaseLayout>

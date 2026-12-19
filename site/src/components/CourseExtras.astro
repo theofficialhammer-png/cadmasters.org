@@ -1,0 +1,63 @@
+---
+import Icon from './Icon.astro';
+import CourseCard from './CourseCard.astro';
+import { S } from '../lib/data';
+
+interface Props {
+  course: any;
+}
+const { course } = Astro.props;
+const related = (course.related ?? []).filter((s: string, i: number, a: string[]) => a.indexOf(s) === i).slice(0, 3);
+const firstBatch = course.batches?.[0];
+const registerUrl = firstBatch?.register || `https://www.cadmasters.org/courses/${course.slug}/register`;
+---
+
+<!-- reviews notice (course reviews are not yet enabled on the platform) -->
+{course.reviewsPending !== false && (
+  <section class="section" aria-labelledby="reviews-heading">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6">
+      <h2 id="reviews-heading" class="section-title mb-6">Reviews</h2>
+      <div class="flex items-center gap-3 rounded-xl border border-slate-200 bg-cream px-5 py-4 text-sm font-medium text-slate-600">
+        <Icon name="clock" class="h-5 w-5 shrink-0 text-accent" />
+        Course reviews will be available soon.
+      </div>
+    </div>
+  </section>
+)}
+
+<!-- register CTA -->
+<section class="section bg-navy" aria-label="Register for this course">
+  <div class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-4 sm:px-6 md:flex-row md:items-center">
+    <div>
+      <p class="section-eyebrow !text-white/70">Ready to start?</p>
+      <h2 class="mt-2 text-2xl font-bold text-white sm:text-3xl">Register for {course.title}</h2>
+      <p class="mt-2 max-w-xl text-sm text-slate-300">
+        Secure your seat in the next batch through the CAD Masters student portal, or message us on WhatsApp for advice on the right track.
+      </p>
+    </div>
+    <div class="flex shrink-0 flex-wrap gap-3">
+      <a href={registerUrl} class="btn-brand" target="_blank" rel="noopener noreferrer">
+        Register Now <Icon name="arrow-right" class="h-4 w-4" />
+      </a>
+      <a href={S.whatsapp} class="btn-white" target="_blank" rel="noopener noreferrer">
+        <Icon name="whatsapp" class="h-4 w-4" /> WhatsApp Us
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- related courses -->
+{related.length > 0 && (
+  <section class="section" aria-labelledby="related-heading">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6">
+      <h2 id="related-heading" class="section-title mb-8">Related Courses</h2>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {related.map((s: string) => (
+          <div class="reveal">
+            <CourseCard slug={s} />
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
