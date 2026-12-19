@@ -61,22 +61,25 @@
 }
 
 /* ---------- base ---------- */
-html {
-  scroll-behavior: smooth;
-}
-body {
-  @apply bg-white text-slate-700 antialiased;
-}
-::selection {
-  @apply bg-brand/15 text-brand;
-}
-:focus-visible {
-  @apply outline-2 outline-offset-2 outline-accent;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-slate-700 antialiased;
+  }
+  ::selection {
+    @apply bg-brand/15 text-brand;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+  }
 }
 
-.skip-link {
-  @apply sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:bg-white focus:text-brand focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-lg focus:font-medium;
-}
+@layer components {
+  .skip-link {
+    @apply sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:bg-white focus:text-brand focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-lg focus:font-medium;
+  }
 
 /* ---------- buttons ---------- */
 .btn-brand {
@@ -209,3 +212,5 @@ body {
     transition: none;
   }
 }
+}
+/* end @layer components */
